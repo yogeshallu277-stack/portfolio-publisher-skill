@@ -7,22 +7,22 @@ This tutorial installs the skill for your own Codex account. You need the skill 
 1. Open a terminal.
 2. Create the skills directory if it does not exist yet:
 
-   **PowerShell:** `New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\skills"`
+   **PowerShell:** `New-Item -ItemType Directory -Force "$env:USERPROFILE\.agents\skills"`
 
-   **macOS or Linux:** `mkdir -p "$HOME/.codex/skills"`
+   **macOS or Linux:** `mkdir -p "$HOME/.agents/skills"`
 
 3. Run the command for your operating system.
 
-   **Windows PowerShell** (replace `YOUR_USERNAME` with your Windows account folder name):
+   **Windows PowerShell:**
 
    ```powershell
-   git clone https://github.com/yogeshallu277-stack/portfolio-publisher-skill.git "$env:USERPROFILE\.codex\skills\portfolio-publisher"
+   git clone https://github.com/yogeshallu277-stack/portfolio-publisher-skill.git "$env:USERPROFILE\.agents\skills\portfolio-publisher"
    ```
 
    **macOS or Linux:**
 
    ```sh
-   git clone https://github.com/yogeshallu277-stack/portfolio-publisher-skill.git "$HOME/.codex/skills/portfolio-publisher"
+   git clone https://github.com/yogeshallu277-stack/portfolio-publisher-skill.git "$HOME/.agents/skills/portfolio-publisher"
    ```
 
 ## Option 2: Install without Git
@@ -32,10 +32,10 @@ This tutorial installs the skill for your own Codex account. You need the skill 
 3. Extract the ZIP file.
 4. Rename the extracted `portfolio-publisher-skill` folder to `portfolio-publisher`.
 5. Move that folder into your Codex skills directory:
-   - Windows: `%USERPROFILE%\.codex\skills\portfolio-publisher`
-   - macOS or Linux: `~/.codex/skills/portfolio-publisher`
+   - Windows: `%USERPROFILE%\.agents\skills\portfolio-publisher`
+   - macOS or Linux: `~/.agents/skills/portfolio-publisher`
 
-Check that the final path ends in `portfolio-publisher/SKILL.md`. The README and other repository files can stay beside `SKILL.md`.
+For a project-only install, put the folder in `.agents/skills/portfolio-publisher` inside the project instead. Check that the final path ends in `portfolio-publisher/SKILL.md`. The README and other repository files can stay beside `SKILL.md`.
 
 ## Use the skill
 

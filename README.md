@@ -4,7 +4,7 @@ A reusable Codex skill for creating or updating a personal portfolio from real C
 
 ## Install
 
-Copy the `portfolio-publisher` folder into your Codex skills directory. The folder must contain `SKILL.md`.
+Download or clone this repository into your Codex skills directory and name the installed folder `portfolio-publisher`. Its root `SKILL.md` is the skill entrypoint. For example, the resulting layout should be `~/.codex/skills/portfolio-publisher/SKILL.md`.
 
 Then invoke it with `$portfolio-publisher`, or ask Codex to build/update and publish your portfolio.
 

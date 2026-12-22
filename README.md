@@ -4,9 +4,23 @@ A reusable Codex skill for creating or updating a personal portfolio from real C
 
 ## Install
 
-Download or clone this repository into your Codex user skills directory and name the installed folder `portfolio-publisher`. Its root `SKILL.md` is the skill entrypoint. For example, the resulting layout should be `~/.agents/skills/portfolio-publisher/SKILL.md`. For one project only, use `.agents/skills/portfolio-publisher/SKILL.md` inside that project.
+On Windows, open PowerShell and run:
 
-Then invoke it with `$portfolio-publisher`, or ask Codex to build/update and publish your portfolio.
+```powershell
+irm https://raw.githubusercontent.com/yogeshallu277-stack/portfolio-publisher-skill/main/install.ps1 | iex
+```
+
+The installer saves `SKILL.md` under `$env:USERPROFILE\.agents\skills\portfolio-publisher`. For manual or project-only installation, put the skill folder in `~/.agents/skills/portfolio-publisher` or `.agents/skills/portfolio-publisher` inside the project.
+
+## Use
+
+Start a new Codex chat and type `$portfolio-publisher` followed by your request, for example:
+
+```text
+$portfolio-publisher Build a portfolio from my CV and publish it to GitHub Pages.
+```
+
+You can send that text as a normal chat message; an autocomplete popup is not required. You can also describe a portfolio task without the `$` prefix and Codex may select the skill automatically.
 
 ## Scope
 
